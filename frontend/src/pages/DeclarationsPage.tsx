@@ -30,7 +30,7 @@ export function DeclarationsPage() {
         <div>
           <h1 className="text-xl font-semibold text-slate-900">Risk Analyst Workbench</h1>
           <p className="text-sm text-slate-500">
-            Triage today's high-risk customs declarations.
+            Triage today's high-risk import declarations.
           </p>
         </div>
         <div className="text-xs text-slate-500">

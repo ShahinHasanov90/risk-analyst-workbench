@@ -11,20 +11,20 @@ from .models import (
 )
 
 _IMPORTERS = [
-    ("Caspian Logistics LLC", "TIN-4401228901"),
-    ("Baku Trade House", "TIN-4402111932"),
-    ("Gilan Import Group", "TIN-4403887712"),
+    ("Northwind Logistics LLC", "TIN-4401228901"),
+    ("Harbor Trade House", "TIN-4402111932"),
+    ("Bluefield Import Group", "TIN-4403887712"),
     ("Silk Road Freight", "TIN-4404550012"),
-    ("Azpetrol Supplies", "TIN-4405002231"),
-    ("Nakhchivan Traders", "TIN-4406990887"),
-    ("Ganja Agricargo", "TIN-4407112003"),
-    ("Sumgait Chemicals", "TIN-4408554400"),
-    ("Absheron Metals", "TIN-4409880012"),
-    ("Khazar Electronics", "TIN-4410223344"),
+    ("Delta Fuel Supplies", "TIN-4405002231"),
+    ("Summit Traders", "TIN-4406990887"),
+    ("Greenvale Agricargo", "TIN-4407112003"),
+    ("Riverside Chemicals", "TIN-4408554400"),
+    ("Ironbridge Metals", "TIN-4409880012"),
+    ("Lakeshore Electronics", "TIN-4410223344"),
 ]
 
 _ORIGINS = ["TR", "DE", "CN", "RU", "AE", "IR", "KZ", "US", "IT", "GE"]
-_OFFICES = ["Baku Port", "Astara Land", "Khudat Rail", "Aghstafa Land", "BTIA Airport"]
+_OFFICES = ["Seaport", "South Land Border", "North Rail", "West Land Border", "Main Airport"]
 _HS = [
     ("8517.12", "Mobile phones"),
     ("2710.12", "Light oils and preparations"),
@@ -106,7 +106,7 @@ def build_seed(count: int = 55, seed: int = 42) -> list[Declaration]:
         out.append(
             Declaration(
                 id=f"DCL-{2026000 + i:07d}",
-                reference=f"AZ/{office[:3].upper()}/{i:04d}",
+                reference=f"DCL/{office[:3].upper()}/{i:04d}",
                 importer_name=importer,
                 importer_tin=tin,
                 origin_country=origin,

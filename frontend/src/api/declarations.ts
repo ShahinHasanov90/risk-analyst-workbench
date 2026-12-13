@@ -37,7 +37,7 @@ export function useDeclarationAction(id: string | null) {
     mutationFn: (payload) =>
       request<CaseEvent>(`/declarations/${id}/actions`, {
         method: "POST",
-        body: { actor: "analyst@customs.local", ...payload },
+        body: { actor: "analyst@workbench.local", ...payload },
       }),
     onSuccess: () => {
       if (id) {

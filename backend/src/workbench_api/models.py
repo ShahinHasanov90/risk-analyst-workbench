@@ -74,4 +74,4 @@ class DeclarationDetail(BaseModel):
 class ActionRequest(BaseModel):
     action: str
     note: Optional[str] = None
-    actor: str = "analyst@customs.local"
+    actor: str = "analyst@workbench.local"

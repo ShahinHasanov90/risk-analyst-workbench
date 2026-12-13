@@ -1,6 +1,6 @@
 # risk-analyst-workbench
 
-A productivity tool for customs risk analysts. The app surfaces the daily
+A productivity tool for trade risk analysts. The app surfaces the daily
 backlog of high-risk import declarations, lets the analyst drill into any one
 of them, and records the disposition (release, inspect, request more
 documents, escalate) as an immutable case event.
@@ -96,7 +96,7 @@ backend, so nothing else needs to be configured.
   narrow interface, so swapping in SQLAlchemy or a repository pattern later
   is straightforward.
 - **Immutable `CaseEvent` log.** Every action creates an event rather than
-  mutating history. This matches how real audit-sensitive customs systems
+  mutating history. This matches how real audit-sensitive compliance systems
   work and makes the timeline component trivial.
 - **Pure `apply_action`.** State transitions live in a free function that
   takes a declaration and returns a new one. It is easy to unit test and

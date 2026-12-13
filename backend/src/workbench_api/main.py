@@ -8,7 +8,7 @@ def create_app() -> FastAPI:
     app = FastAPI(
         title="Risk Analyst Workbench API",
         version="0.1.0",
-        description="Backend for triaging high-risk customs declarations.",
+        description="Backend for triaging high-risk import declarations.",
     )
     app.add_middleware(
         CORSMiddleware,
